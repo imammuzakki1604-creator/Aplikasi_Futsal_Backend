@@ -1,0 +1,7 @@
+node_modules/
+.env
+*.log
+
+# Kunci rahasia: jangan pernah di-commit
+serviceAccountKey*.json
+*-firebase-adminsdk-*.json
